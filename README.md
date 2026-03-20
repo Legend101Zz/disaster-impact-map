@@ -48,3 +48,8 @@ export default tseslint.config({
   },
 })
 ```
+
+## Development log
+
+### 2026-03-20
+- Guard the legend so the ordering holds across runs.
