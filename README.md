@@ -53,3 +53,7 @@ export default tseslint.config({
 
 ### 2026-03-20
 - Guard the legend so the ordering holds across runs.
+
+### 2026-03-22
+- Guard the tile layer so the ordering holds across runs.
+- Validate the legend so the two paths can no longer disagree.
