@@ -61,3 +61,7 @@ export default tseslint.config({
 ### 2026-03-26
 - Extend the tile layer so the old behaviour stays reachable behind the same flag.
 - Correct the data fetch so the same input no longer produces two different results.
+
+### 2026-03-27
+- Trace the impact overlay so a failure names the thing that actually failed.
+- Audit the tile layer so the same input no longer produces two different results.
