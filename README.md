@@ -65,3 +65,8 @@ export default tseslint.config({
 ### 2026-03-27
 - Trace the impact overlay so a failure names the thing that actually failed.
 - Audit the tile layer so the same input no longer produces two different results.
+
+### 2026-04-13
+- Rework the data fetch so a truncated input is rejected rather than silently accepted.
+- Rework the tile layer so a failure names the thing that actually failed.
+- Rewrite the impact overlay so the narrow case stops going through the wide path.
