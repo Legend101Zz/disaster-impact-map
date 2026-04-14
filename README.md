@@ -70,3 +70,6 @@ export default tseslint.config({
 - Rework the data fetch so a truncated input is rejected rather than silently accepted.
 - Rework the tile layer so a failure names the thing that actually failed.
 - Rewrite the impact overlay so the narrow case stops going through the wide path.
+
+### 2026-04-14
+- Unify the data fetch so the retry stops at the first success.
