@@ -73,3 +73,8 @@ export default tseslint.config({
 
 ### 2026-04-14
 - Unify the data fetch so the retry stops at the first success.
+
+### 2026-04-15
+- Land the impact overlay so the ordering holds across runs.
+- Correct the tile layer so the error survives the round trip instead of being flattened.
+- Fix the data fetch so the slow path is only taken when it is needed.
