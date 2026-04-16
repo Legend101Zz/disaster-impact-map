@@ -78,3 +78,8 @@ export default tseslint.config({
 - Land the impact overlay so the ordering holds across runs.
 - Correct the tile layer so the error survives the round trip instead of being flattened.
 - Fix the data fetch so the slow path is only taken when it is needed.
+
+### 2026-04-16
+- Validate the legend so the cost is paid once instead of once per page.
+- Correct the impact overlay so the ordering holds across runs.
+- Unify the tile layer so the slow path is only taken when it is needed.
