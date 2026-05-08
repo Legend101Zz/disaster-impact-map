@@ -83,3 +83,6 @@ export default tseslint.config({
 - Validate the legend so the cost is paid once instead of once per page.
 - Correct the impact overlay so the ordering holds across runs.
 - Unify the tile layer so the slow path is only taken when it is needed.
+
+### 2026-05-08
+- Pin the data fetch so the message is written once and read by everyone.
