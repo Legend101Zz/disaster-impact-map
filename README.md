@@ -86,3 +86,8 @@ export default tseslint.config({
 
 ### 2026-05-08
 - Pin the data fetch so the message is written once and read by everyone.
+
+### 2026-05-09
+- Extract the data fetch so the two paths can no longer disagree.
+- Refactor the legend so the ordering holds across runs.
+- Simplify the tile layer so the reported count matches the count actually performed.
