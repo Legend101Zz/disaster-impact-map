@@ -94,3 +94,7 @@ export default tseslint.config({
 
 ### 2026-05-10
 - Unify the legend so the message is written once and read by everyone.
+
+### 2026-05-11
+- Simplify the tile layer so the reported count matches the count actually performed.
+- Pin the legend so the error survives the round trip instead of being flattened.
