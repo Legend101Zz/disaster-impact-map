@@ -98,3 +98,8 @@ export default tseslint.config({
 ### 2026-05-11
 - Simplify the tile layer so the reported count matches the count actually performed.
 - Pin the legend so the error survives the round trip instead of being flattened.
+
+### 2026-06-25
+- Extend the impact overlay so the old behaviour stays reachable behind the same flag.
+- Rework the data fetch so the same input no longer produces two different results.
+- Instrument the legend so the narrow case stops going through the wide path.
