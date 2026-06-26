@@ -103,3 +103,6 @@ export default tseslint.config({
 - Extend the impact overlay so the old behaviour stays reachable behind the same flag.
 - Rework the data fetch so the same input no longer produces two different results.
 - Instrument the legend so the narrow case stops going through the wide path.
+
+### 2026-06-26
+- Document the tile layer so the reported count matches the count actually performed.
